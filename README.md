@@ -1,15 +1,3 @@
-
-
-<p align="center">
- <!-- <a href="https://www.adityavsingh.com/"><img alt="Website" src="https://img.shields.io/badge/Website-www.adityavsingh.com-blue?style=flat-square&logo=google-chrome"></a> -->
-<a href="https://www.linkedin.com/in/jitendra-patel-637362a5/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Jitendra%20patel-blue?style=flat-square&logo=linkedin"></a>
-<a href="mailto:pateljitendra055@gmail.com"><img alt="Email" src="https://img.shields.io/badge/pateljitendra055@gmail.com-blue?style=flat-square&logo=gmail"></a>
-</p>
-
- <!--⭐️ From [Jitendra Patel](https://github.com/Jitendra1295)-->
-
-
-
 <h1 align="center">Hi, I'm Jitendra Patel</h1>
 
 <h3 align="center">
@@ -28,9 +16,7 @@
 
 ## About Me
 
-Senior Full Stack Software Engineer with experience
-building scalable, secure and high-performance
-web applications.
+Senior Full Stack Software Engineer with 7+ years of experience building scalable web applications, backend services and cloud-native solutions. I focus on clean architecture, reliable APIs, security and performance across the full development lifecycle.
 
 - Full-stack application development
 - Microservices and distributed systems
@@ -51,7 +37,7 @@ web applications.
 
 ### Databases & Messaging
 
-![Database](https://skillicons.dev/icons?i=mongodb,postgres,dynamodb,redis,rabbitmq)
+![Database](https://skillicons.dev/icons?i=mongodb,postgres,dynamodb,redis,rabbitmq,kafka)
 
 ### Cloud & DevOps
 
@@ -69,8 +55,9 @@ web applications.
 | Backend | REST, GraphQL, WebSockets |
 | Security | JWT, OAuth 2.0, RBAC |
 | Cloud | AWS, Serverless, Deployment |
-| Performance | Caching, Streams, Background Jobs |
-| GenAI | LLM Integration, RAG, Vector Databases |
+| Performance | Caching, Streams, Backpressure, Background Jobs |
+| Messaging | Kafka, RabbitMQ, BullMQ, Event-driven Architecture |
+| GenAI | LLM Integration, RAG, Pinecone, MCP |
 | DevOps | Docker, CI/CD, GitHub Actions |
 
 ## Currently Exploring
@@ -86,6 +73,8 @@ web applications.
 
 ## Connect With Me
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jitendra-patel-637362a5/)
+
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)](https://github.com/Jitendra1295)
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pateljitendra055@gmail.com)
@@ -93,5 +82,5 @@ web applications.
 ---
 
 <p align="center">
-  Building scalable systems and solving real-world problems.
+  Building reliable software, from user interfaces to distributed backend systems.
 </p>
